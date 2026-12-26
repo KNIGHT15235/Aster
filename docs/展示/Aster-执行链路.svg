@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="634" viewBox="0 0 720 634" role="img" aria-labelledby="t d">
+<title id="t">Aster 的通用对话与项目工作台</title><desc id="d">通用会话由 DSH 组织模型与工具循环。受限项目工作台独立读取证据并生成草稿，经确认后保存。三种调度对应不同路径。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei",sans-serif;text-anchor:middle}.h{font-size:19px;font-weight:700}.s{font-size:15.5px}.arrow{stroke:#5f7c84;stroke-width:2;fill:none;marker-end:url(#a)}</style>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#5f7c84"/></marker></defs>
+<rect width="720" height="634" fill="white"/>
+<rect x="34" y="6" width="314" height="68" rx="9" fill="#244b6e" stroke="#244b6e"/><text x="191" y="33" class="h" fill="white">A　通用对话</text><text x="191" y="57" class="s" fill="white">消息、附件与工作目录</text>
+<rect x="380" y="6" width="314" height="68" rx="9" fill="#16695f" stroke="#16695f"/><text x="537" y="33" class="h" fill="white">B　项目工作台</text><text x="537" y="57" class="s" fill="white">项目、显式选择的资料与问题</text>
+<rect x="34" y="194" width="314" height="68" rx="9" fill="#f1f5fa" stroke="#c9d9e8"/><text x="191" y="221" class="h" fill="#244b6e">Cowork 会话层</text><text x="191" y="245" class="s" fill="#344f5a">绑定桌面与 DSH 会话，登记活动回合</text>
+<rect x="380" y="194" width="314" height="68" rx="9" fill="#ebf6f2" stroke="#b6d9d0"/><text x="537" y="221" class="h" fill="#16695f">工作台主进程</text><text x="537" y="245" class="s" fill="#344f5a">校验主框架、文件范围与后台授权</text>
+<rect x="34" y="288" width="314" height="68" rx="9" fill="#f1f5fa" stroke="#c9d9e8"/><text x="191" y="315" class="h" fill="#244b6e">DSH Agent Loop</text><text x="191" y="339" class="s" fill="#344f5a">组装上下文，请求模型并解析工具调用</text>
+<rect x="380" y="288" width="314" height="68" rx="9" fill="#ebf6f2" stroke="#b6d9d0"/><text x="537" y="315" class="h" fill="#16695f">证据与上下文</text><text x="537" y="339" class="s" fill="#344f5a">片段召回、已确认记忆、摘要和待办</text>
+<rect x="34" y="382" width="314" height="68" rx="9" fill="#f1f5fa" stroke="#c9d9e8"/><text x="191" y="409" class="h" fill="#244b6e">执行工具并回传结果</text><text x="191" y="433" class="s" fill="#344f5a">按策略审批，工具结果可驱动下一步</text>
+<rect x="380" y="382" width="314" height="68" rx="9" fill="#ebf6f2" stroke="#b6d9d0"/><text x="537" y="409" class="h" fill="#16695f">本地摘录或在线单次请求</text><text x="537" y="433" class="s" fill="#344f5a">在线校验结论与引用，不暴露执行工具</text>
+<rect x="34" y="476" width="314" height="68" rx="9" fill="#f1f5fa" stroke="#c9d9e8"/><text x="191" y="503" class="h" fill="#244b6e">事件流与会话历史</text><text x="191" y="527" class="s" fill="#344f5a">回传进度、展示结果、持久化消息</text>
+<rect x="380" y="476" width="314" height="68" rx="9" fill="#ebf6f2" stroke="#b6d9d0"/><text x="537" y="503" class="h" fill="#16695f">确认后交付</text><text x="537" y="527" class="s" fill="#344f5a">复核资料版本，独占创建 Markdown</text>
+<rect x="34" y="100" width="660" height="68" rx="8" fill="#f4f5f7" stroke="#d0dce0"/>
+<text x="364" y="126" class="h" fill="#243c49">Electron 进程边界</text><text class="s" x="364" y="150" fill="#445668">渲染层通过预加载接口提交 IPC 请求，主进程分发到对应模块</text>
+<path class="arrow" d="M191 75v21"/><path class="arrow" d="M191 169v21"/><path class="arrow" d="M191 263v21"/><path class="arrow" d="M191 357v21"/><path class="arrow" d="M191 451v21"/>
+<path class="arrow" d="M537 75v21"/><path class="arrow" d="M537 169v21"/><path class="arrow" d="M537 263v21"/><path class="arrow" d="M537 357v21"/><path class="arrow" d="M537 451v21"/>
+<path class="arrow" stroke-dasharray="5,4" d="M34 416H11V322H31"/>
+<rect x="34" y="576" width="660" height="52" rx="9" fill="#fcf5e9" stroke="#eddbba"/>
+<text class="s" x="364" y="607" fill="#74542f">通用定时任务进入 A　　·　　项目周计划进入 B　　·　　个人提醒直接通知</text></svg>

@@ -1,0 +1,78 @@
+{
+  "samples": 10,
+  "top1": 9,
+  "top2": 10,
+  "validRanges": 10,
+  "results": [
+    {
+      "question": "发布门槛",
+      "expected": "01-迭代计划.md",
+      "top": "01-迭代计划.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "查询解析修复",
+      "expected": "01-迭代计划.md",
+      "top": "03-发布回执.md",
+      "rank": 2,
+      "positions": true
+    },
+    {
+      "question": "下周发布计划",
+      "expected": "01-迭代计划.md",
+      "top": "01-迭代计划.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "中英文混合检索样例",
+      "expected": "02-测试记录.md",
+      "top": "02-测试记录.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "48 条固定样例",
+      "expected": "02-测试记录.md",
+      "top": "02-测试记录.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "项目 API 索引重建",
+      "expected": "02-测试记录.md",
+      "top": "02-测试记录.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "0.8.4 版本",
+      "expected": "03-发布回执.md",
+      "top": "03-发布回执.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "发布后抽测",
+      "expected": "03-发布回执.md",
+      "top": "03-发布回执.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "没有回滚",
+      "expected": "03-发布回执.md",
+      "top": "03-发布回执.md",
+      "rank": 1,
+      "positions": true
+    },
+    {
+      "question": "七天无结果查询比例",
+      "expected": "03-发布回执.md",
+      "top": "03-发布回执.md",
+      "rank": 1,
+      "positions": true
+    }
+  ]
+}

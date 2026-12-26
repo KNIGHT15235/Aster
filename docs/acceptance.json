@@ -1,0 +1,64 @@
+{
+  "testedOn": "2026-12-26",
+  "platform": "Windows x64",
+  "fixture": "examples/星图搜索",
+  "upstream": "netease-youdao/LobsterAI@9b71ed3698bf740acd9dd4c624d41ef552f075ff",
+  "live": true,
+  "reviewModel": "deepseek-flash",
+  "reviewRequests": 2,
+  "offlineReplay": true,
+  "productionBuild": true,
+  "mainTypecheck": true,
+  "rendererTypecheck": true,
+  "selectedVitest": {
+    "files": 17,
+    "passed": 359,
+    "skipped": 1,
+    "skipReason": "POSIX shim, Windows",
+    "repeatedSubset": {
+      "Asia/Shanghai": 43,
+      "America/New_York": 43
+    }
+  },
+  "commonChat": {
+    "desktop": true,
+    "provider": "localhost simulated Chat Completions",
+    "profileIsolated": true,
+    "streamingBeforeAndAfterRestart": true
+  },
+  "workspace": {
+    "osProtectedSettingsMarker": true,
+    "hiddenAndRestored": true,
+    "restart": true,
+    "temporaryModelConfigCleared": true,
+    "simulatedFilePicker": true,
+    "confirmation": "scripted through desktop UI",
+    "reports": [
+      {
+        "period": 1,
+        "evidence": 2,
+        "confirmed": true,
+        "pending": 2,
+        "filename": "展示/第1期复盘.md"
+      },
+      {
+        "period": 2,
+        "evidence": 3,
+        "confirmed": true,
+        "pending": 1,
+        "filename": "展示/第2期复盘.md"
+      }
+    ]
+  },
+  "retrieval": "retrieval-results.json",
+  "screens": [
+    "展示/workspace.png",
+    "展示/setup.png",
+    "展示/reopened.png",
+    "展示/review-1.png",
+    "展示/review-2.png",
+    "展示/confirmed.png",
+    "展示/memory.png",
+    "展示/reminders.png"
+  ]
+}

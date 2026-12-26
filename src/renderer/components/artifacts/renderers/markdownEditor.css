@@ -1,0 +1,92 @@
+/* CodeMirror Markdown source editor chrome ---------------------------------- */
+
+.markdown-file-editor {
+  --md-code-font: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+  --md-muted: var(--lobster-text-muted);
+  --md-code-fg: #383a42;
+  height: 100%;
+}
+.dark .markdown-file-editor { --md-code-fg: #abb2bf; }
+
+.markdown-file-editor > .cm-editor { height: 100%; background: transparent; color: var(--lobster-foreground); }
+.markdown-file-editor > .cm-editor.cm-focused { outline: none; }
+.markdown-file-editor .cm-scroller { overflow: auto; }
+.markdown-file-editor .cm-content { caret-color: var(--lobster-foreground); }
+.markdown-file-editor .cm-cursor,
+.markdown-file-editor .cm-dropCursor { border-left: 1.5px solid var(--lobster-foreground); }
+.markdown-file-editor .cm-selectionLayer .cm-selectionBackground {
+  background: color-mix(in srgb, var(--lobster-primary) 14%, transparent) !important;
+}
+.markdown-file-editor .cm-editor.cm-focused .cm-selectionLayer .cm-selectionBackground {
+  background: color-mix(in srgb, var(--lobster-primary) 24%, transparent) !important;
+}
+.markdown-file-editor .cm-placeholder { color: var(--md-muted); }
+.markdown-file-editor .cm-gutters { background: transparent; color: var(--md-muted); border: none; }
+.markdown-file-editor .cm-searchMatch { background: color-mix(in srgb, var(--lobster-warning) 28%, transparent); border-radius: 2px; }
+.markdown-file-editor .cm-searchMatch.cm-searchMatch-selected { background: color-mix(in srgb, var(--lobster-warning) 60%, transparent); }
+
+/* Search panel */
+.markdown-file-editor .cm-panels { background: var(--lobster-background); color: var(--lobster-foreground); }
+.markdown-file-editor .cm-panels.cm-panels-top { border-bottom: 1px solid var(--lobster-border); }
+.markdown-file-editor .cm-panels.cm-panels-bottom { border-top: 1px solid var(--lobster-border); }
+.markdown-file-editor .cm-search { padding: 8px 36px 6px 12px; font-family: inherit; font-size: 12px; line-height: 28px; }
+.markdown-file-editor .cm-search .cm-textfield {
+  height: 26px; margin: 0 4px 4px 0; padding: 0 8px; border: 1px solid var(--lobster-input-border); border-radius: 6px;
+  background: var(--lobster-surface); color: var(--lobster-foreground); font-size: 12px; vertical-align: middle;
+}
+.markdown-file-editor .cm-search .cm-textfield:focus { outline: none; border-color: var(--lobster-primary); }
+.markdown-file-editor .cm-search .cm-button {
+  height: 26px; margin: 0 4px 4px 0; padding: 0 10px; border: 1px solid var(--lobster-border); border-radius: 6px;
+  background: var(--lobster-surface); background-image: none; color: var(--lobster-foreground); font-size: 12px; vertical-align: middle;
+}
+.markdown-file-editor .cm-search .cm-button:hover { background: var(--lobster-surface-raised); }
+.markdown-file-editor .cm-panel.cm-search label { margin-right: 10px; color: var(--lobster-text-secondary); font-size: 12px; white-space: nowrap; }
+.markdown-file-editor .cm-search input[type='checkbox'] { margin: 0 4px 0 0; vertical-align: -2px; accent-color: var(--lobster-primary); }
+.markdown-file-editor .cm-search button[name='close'] { top: 8px; right: 10px; color: var(--md-muted); font-size: 18px; line-height: 1; }
+
+/* Code token palette (One Light / One Dark, matching chat code blocks) */
+.markdown-file-editor .md-tok-keyword { color: #a626a4; }
+.markdown-file-editor .md-tok-name { color: #e45649; }
+.markdown-file-editor .md-tok-function { color: #4078f2; }
+.markdown-file-editor .md-tok-constant,
+.markdown-file-editor .md-tok-atom { color: #986801; }
+.markdown-file-editor .md-tok-definition { color: #383a42; }
+.markdown-file-editor .md-tok-type { color: #c18401; }
+.markdown-file-editor .md-tok-operator,
+.markdown-file-editor .md-tok-url { color: #0184bc; }
+.markdown-file-editor .md-tok-comment { color: #a0a1a7; }
+.markdown-file-editor .md-tok-string { color: #50a14f; }
+.markdown-file-editor .md-tok-invalid { color: #ca1243; }
+.dark .markdown-file-editor .md-tok-keyword { color: #c678dd; }
+.dark .markdown-file-editor .md-tok-name { color: #e06c75; }
+.dark .markdown-file-editor .md-tok-function { color: #61afef; }
+.dark .markdown-file-editor .md-tok-constant,
+.dark .markdown-file-editor .md-tok-atom { color: #d19a66; }
+.dark .markdown-file-editor .md-tok-definition { color: #abb2bf; }
+.dark .markdown-file-editor .md-tok-type { color: #e5c07b; }
+.dark .markdown-file-editor .md-tok-operator,
+.dark .markdown-file-editor .md-tok-url { color: #56b6c2; }
+.dark .markdown-file-editor .md-tok-comment { color: #7d8799; }
+.dark .markdown-file-editor .md-tok-string { color: #98c379; }
+.dark .markdown-file-editor .md-tok-invalid { color: #ffffff; }
+
+/* Source view --------------------------------------------------------------- */
+
+.md-source-view .cm-scroller { font-family: var(--md-code-font); font-size: var(--lobster-code-font-size); line-height: 1.6; }
+.md-source-view .cm-content { padding: 16px 0 80px; }
+.markdown-file-editor.md-source-view .cm-line { padding: 0 20px 0 8px; }
+.md-source-view .cm-lineNumbers .cm-gutterElement { min-width: 2.5em; padding: 0 4px 0 12px; }
+.md-source-view .md-tok-heading { font-weight: 600; color: var(--lobster-foreground); }
+.md-source-view .md-tok-emphasis { font-style: italic; }
+.md-source-view .md-tok-strong { font-weight: 600; }
+.md-source-view .md-tok-strike { text-decoration: line-through; }
+.md-source-view .md-tok-link { color: var(--lobster-primary); }
+.md-source-view .md-tok-url { color: var(--md-muted); }
+.md-source-view .md-tok-mark,
+.md-source-view .md-tok-separator { color: var(--md-muted); }
+.md-source-view .md-tok-quote { color: var(--lobster-text-secondary); }
+.md-source-view .md-tok-monospace { color: var(--md-code-fg); }
+.md-source-view .md-frontmatter-source,
+.md-source-view .md-frontmatter-source * {
+  color: var(--md-muted) !important; font-weight: 400 !important; font-style: normal !important; text-decoration: none !important;
+}
